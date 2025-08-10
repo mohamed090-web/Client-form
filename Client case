@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Client Case - Coach M.Alalfy</title>
+</head>
+<body>
+  <h1>Client Case</h1>
+  <h2>Coach M.Alalfy</h2>
+  <form action="https://formsubmit.co/medoalalfy2000@gmail.com" method="POST">
+    <label>Name:<br /><input type="text" name="Name" required /></label><br /><br />
+    <label>Age:<br /><input type="number" name="Age" required /></label><br /><br />
+    <label>Height (cm):<br /><input type="number" name="Height" required /></label><br /><br />
+    <label>Weight (kg):<br /><input type="number" name="Weight" required /></label><br /><br />
+    <label>Body Fat Percentage:<br /><input type="number" step="0.1" name="BodyFat" required /></label><br /><br />
+    <label>Goal:<br /><textarea name="Goal" required></textarea></label><br /><br />
+    <label>Health Conditions (Chronic or others):<br /><textarea name="HealthConditions" required></textarea></label><br /><br />
+    <label>Number of Training Days per Week:<br /><input type="number" name="TrainingDays" required /></label><br /><br />
+    <label>Work Nature:<br /><textarea name="WorkNature" required></textarea></label><br /><br />
+    <label>Available Training Time (Daily):<br /><textarea name="TrainingTime" required></textarea></label><br /><br />
+    <label>Food Allergies:<br /><textarea name="FoodAllergies" required></textarea></label><br /><br />
+    <label>Current Diet Plan:<br /><textarea name="CurrentDiet" required></textarea></label><br /><br />
+    <button type="submit">Submit</button>
+  </form>
+</body>
+</html>
